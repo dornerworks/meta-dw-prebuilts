@@ -1,4 +1,4 @@
-IMAGE_INSTALL_append = "\
+IMAGE_INSTALL_append_u96v2-sbc= "\
         ultra96-wpa \
         wilc3000-fw \
         wilc\
