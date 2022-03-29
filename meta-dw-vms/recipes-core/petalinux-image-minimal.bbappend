@@ -3,5 +3,4 @@ IMAGE_INSTALL_append = "\
         wilc3000-fw \
         wilc\
         ultra96-misc \
-        ultra96-ap-setup \
     "
