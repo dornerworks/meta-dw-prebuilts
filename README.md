@@ -16,13 +16,13 @@ dw-vms
 │   ├── conf
 │   │   └── layer.conf
 │   └── recipes-*
-├── meta-default-vm
+├── meta-vm-default
 │   ├── conf
 │   │   ├── multiconfig
 │   │   │   ├── vm0.conf
 │   │   └── layer.conf
 │   └── recipes-*
-├── meta-docker-vm
+├── meta-vm-docker
 │   ├── conf
 │   │   ├── multiconfig
 │   │   │   ├── vm1.conf
