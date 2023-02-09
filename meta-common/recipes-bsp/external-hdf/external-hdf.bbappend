@@ -1,0 +1,1 @@
+HDF_MACHINE_u96v2-sbc = "ultra96"

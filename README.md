@@ -12,20 +12,16 @@ dw-vms
 │   ├── conf
 │   │   └── layer.conf
 │   └── recipes-*
-├── meta-docker
-│   ├── conf
-│   │   └── layer.conf
-│   └── recipes-*
 ├── meta-vm-default
 │   ├── conf
 │   │   ├── multiconfig
-│   │   │   ├── vm0.conf
+│   │   │   ├── vm-default.conf
 │   │   └── layer.conf
 │   └── recipes-*
 ├── meta-vm-docker
 │   ├── conf
 │   │   ├── multiconfig
-│   │   │   ├── vm1.conf
+│   │   │   ├── vm-docker.conf
 │   │   └── layer.conf
 │   └── recipes-*
 └── README.md
@@ -49,3 +45,9 @@ Each layer includes some example recipes to demonstrate the capabilities of mult
 * recipes-core/init-ifupdown: Different versions of the interfaces file.
 * recipes-core/images: Custom VM images, used to keep track of different packages for different VMs.
 * recipes-kernel/linux: Different kernel features (in this example, ethernet and CAN drivers).
+
+## Building
+```sh
+git config --global url."https://github.com/".insteadOf git://github.com/
+MACHINE=zcu102-zynqmp bitbake mc:vm-default:image mc:vm-docker:image
+```
