@@ -1,0 +1,6 @@
+{
+    "insecure-registries": ["localhost:5000"],
+    "max-concurrent-downloads": 1,
+    "mtu": 1000,
+    "network-control-plane-mtu": 1000
+}
