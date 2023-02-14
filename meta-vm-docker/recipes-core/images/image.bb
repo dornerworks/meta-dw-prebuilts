@@ -1,4 +1,4 @@
-require recipes-core/images/petalinux-image-minimal.bb
+require recipes-core/images/base-dw-image.bb
 DESCRIPTION = "docker custom image"
 LICENSE = "MIT"
 

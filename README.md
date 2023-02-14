@@ -48,6 +48,15 @@ Each layer includes some example recipes to demonstrate the capabilities of mult
 
 ## Building
 ```sh
+# Currently this step is needed because github doesn't seem to support git protocol anymore and a bunch of recipes try to use it
 git config --global url."https://github.com/".insteadOf git://github.com/
+
+source setupsdk
+bitbake-layers add-layer ../sources/meta-avnet
+cd ../sources/dw-vms
+python addlayers.py
+# Build images for the zcu102
 MACHINE=zcu102-zynqmp bitbake mc:vm-default:image mc:vm-docker:image
+# Build images for the ultra96
+MACHINE=u96v2-sbc bitbake mc:vm-default:image mc:vm-docker:image
 ```
