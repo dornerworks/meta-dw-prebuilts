@@ -15,4 +15,4 @@ IMAGE_INSTALL_append_u96v2-sbc = "\
     ultra96-misc \
     "
 
-BAD_RECOMMENDATIONS += "udev-hwdb eudev-hwdb"
+BAD_RECOMMENDATIONS += "udev-hwdb eudev-hwdb avahi-daemon avahi-autoipd"
